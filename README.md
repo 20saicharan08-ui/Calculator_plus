@@ -52,14 +52,3 @@ npm install
 
 npm run dev
 
----
-
-## Deployment
-
-The application is deployed on Netlify with automatic builds from the GitHub repository.
-
----
-
-## Author
-
-Sai Charan
