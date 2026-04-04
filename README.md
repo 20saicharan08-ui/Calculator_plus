@@ -1,4 +1,4 @@
-# Advanced Calculator+
+# Calculator+
 
 Live App: https://adv-calculatorplus.netlify.app
 
@@ -22,7 +22,7 @@ Advanced Calculator+ is a multi-domain calculator designed to solve structured p
 
 ---
 
-## Usage
+## How to Use
 
 1. Open the application using the live link
 2. Select a category
@@ -45,10 +45,12 @@ Advanced Calculator+ is a multi-domain calculator designed to solve structured p
 ## Local Setup
 
 git clone https://github.com/20saicharan08-ui/Calculator_plus.git
+
 cd Calculator_plus
+
 npm install
+
 npm run dev
-```
 
 ---
 
