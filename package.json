@@ -1,13 +1,23 @@
 {
-  "name": "calculator+",
+  "name": "calculator-plus",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "main": "main.js",
   "scripts": {
+    "start": "electron .",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "tsc --noEmit"
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.calculator.plus",
+    "productName": "Calculator+",
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "nsis"
+    }
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.2",
@@ -22,6 +32,9 @@
   "devDependencies": {
     "@types/node": "^22.14.0",
     "@vitejs/plugin-react": "^5.0.0",
+    "electron": "^30.0.0",
+    "electron-builder": "^26.8.1",
+    "electron-packager": "^17.1.2",
     "typescript": "~5.8.2",
     "vite": "^6.2.0"
   }
